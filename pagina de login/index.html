@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Store - Início</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" href="./img/icon.png">
+</head>
+
+<body class="home-page">
+    <header class="main-header">
+        <div class="container">
+            <img src="./img/logo.png" alt="Urban Store Logo" class="header-logo">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="#" id="cart-link" class="cart-icon">🛒<span id="cart-counter">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner">
+            <div class="container">
+                <h1>Promoções de Verão</h1>
+                <p>Até 50% de desconto em produtos selecionados. Aproveite!</p>
+            </div>
+        </section>
+
+        <section id="produtos" class="featured-products">
+            <div class="container">
+                <h2>Produtos em Destaque</h2>
+                <div class="products-grid">
+                    <div class="product-card" data-id="1" data-name="Camiseta Básica" data-price="79.90" data-image="./img/camiseta-preta-simples-usada-por-um-homem.jpg">
+                        <img src="./img/camiseta-preta-simples-usada-por-um-homem.jpg" alt="Produto 1">
+                        <h3>Camiseta Básica</h3>
+                        <p class="price">R$ 79,90</p>
+                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
+                    </div>
+                    <div class="product-card" data-id="2" data-name="Calça Jeans" data-price="149.90" data-image="./img/calca-jeans.jpg">
+                        <img src="./img/calca-jeans.jpg" alt="Produto 2">
+                        <h3>Calça Jeans</h3>
+                        <p class="price">R$ 149,90</p>
+                        <button class="add-to-cart-btn">Adicionar ao Carrinho</button>
+                    </div>
+                    <div class="product-card" data-id="3" data-name="Tênis casual" data-price="299,90" data-image="./img/tenis-casual.jpg">
+                        <img src="./img/tenis-casual.jpg" alt="Produto 3">
+                        <h3>Tênis Casual</h3>
+                        <p class="price">R$ 299,90</p>
+                        <button>Adicionar ao Carrinho</button>
+                    </div>
+                    <div class="product-card" data-id="4" data-name="Corta-vento" data-price="199.90" data-image="./img/jaqueta.jpg">
+                        <img src="./img/jaqueta.jpg" alt="Produto 4">
+                        <h3>Jaqueta Corta-vento</h3>
+                        <p class="price">R$ 199,90</p>
+                        <button>Adicionar ao Carrinho</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="./img/logo.png" alt="Imagem da Urban Store">
+                    </div>
+                    <div id="sobre" class="about-text">
+                        <h2>Sobre a Urban Store</h2>
+                        <p>
+                            Na Urban Store, acreditamos que a moda é uma forma de expressão. Nascemos da paixão por um estilo de vida urbano, moderno e autêntico. Nossa missão é oferecer peças de alta qualidade que combinam conforto e design, permitindo que você construa um guarda-roupa versátil para qualquer ocasião.
+                        </p>
+                        <p>
+                            Selecionamos cuidadosamente cada item, focando em durabilidade, caimento perfeito e nas últimas tendências globais. Mais do que uma loja, somos uma comunidade para quem vive e respira a cultura urbana.
+                        </p>
+                        <a href="#" class="btn-secondary">Saber Mais</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Urban Store. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
